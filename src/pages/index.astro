@@ -1,0 +1,522 @@
+---
+import Layout from '../layouts/Layout.astro'
+---
+
+<Layout>
+  <!-- NAV -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur border-b border-zinc-100">
+    <nav class="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
+      <a href="#" class="font-mono text-sm font-medium text-zinc-900 tracking-tight">jorgerzm</a>
+      <div class="flex items-center gap-6">
+        <div class="hidden sm:flex items-center gap-6 text-sm text-zinc-500">
+          <a href="#proyectos"   class="nav-link" data-es="Proyectos"    data-en="Projects">Proyectos</a>
+          <a href="#skills"      class="nav-link" data-es="Skills"       data-en="Skills">Skills</a>
+          <a href="#lab"         class="nav-link" data-es="Lab"          data-en="Lab">Lab</a>
+          <a href="#sobre-mi"    class="nav-link" data-es="Sobre mí"     data-en="About">Sobre mí</a>
+          <a href="#contacto"    class="nav-link" data-es="Contacto"     data-en="Contact">Contacto</a>
+        </div>
+        <button id="lang-toggle"
+          class="text-xs font-mono font-medium px-2.5 py-1 rounded-md border border-zinc-200 hover:border-zinc-400 transition-colors text-zinc-600">
+          EN
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-14">
+
+    <!-- HERO -->
+    <section class="max-w-5xl mx-auto px-6 py-24 md:py-36">
+      <div class="max-w-2xl">
+        <span class="inline-flex items-center gap-2 text-sm text-emerald-600 font-medium mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span data-es="Disponible para trabajar" data-en="Open to work">Disponible para trabajar</span>
+        </span>
+        <h1 class="text-4xl md:text-5xl font-semibold tracking-tight text-zinc-900 leading-tight mb-6">
+          <span data-es="Hola, soy Jorge" data-en="Hi, I'm Jorge">Hola, soy Jorge</span>
+        </h1>
+        <p class="text-lg text-zinc-500 leading-relaxed mb-8" data-es="Desarrollador full-stack especializado en Java + Spring Boot y React. Background en biología y neurociencia que me dio una visión analítica aplicada a construir software útil y bien estructurado." data-en="Full-stack developer focused on Java + Spring Boot and React. Background in biology and neuroscience that shaped an analytical mindset for building clean, well-structured software.">
+          Desarrollador full-stack especializado en Java + Spring Boot y React. Background en biología y neurociencia que me dio una visión analítica aplicada a construir software útil y bien estructurado.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#proyectos"
+            class="inline-flex items-center gap-2 px-5 py-2.5 bg-zinc-900 text-white text-sm font-medium rounded-lg hover:bg-zinc-700 transition-colors"
+            data-es="Ver proyectos" data-en="View projects">
+            Ver proyectos
+          </a>
+          <a href="/cv.pdf" download
+            class="inline-flex items-center gap-2 px-5 py-2.5 border border-zinc-200 text-zinc-700 text-sm font-medium rounded-lg hover:border-zinc-400 transition-colors"
+            data-es="Descargar CV" data-en="Download CV">
+            Descargar CV
+          </a>
+          <a href="https://linkedin.com/in/jorgerzm" target="_blank"
+            class="inline-flex items-center gap-2 px-5 py-2.5 border border-zinc-200 text-zinc-700 text-sm font-medium rounded-lg hover:border-zinc-400 transition-colors">
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="border-t border-zinc-100 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-2xl font-semibold tracking-tight mb-2" data-es="Proyectos" data-en="Projects">Proyectos</h2>
+        <p class="text-zinc-500 text-sm mb-12" data-es="Lo que he construido" data-en="What I've built">Lo que he construido</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+          <!-- HabitTracker Frontend -->
+          <div class="group border border-zinc-200 rounded-2xl p-6 hover:border-zinc-400 transition-all hover:shadow-sm flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-base">📅</div>
+                <span class="text-xs font-mono text-zinc-400">frontend</span>
+              </div>
+              <span class="text-xs px-2 py-0.5 bg-emerald-50 text-emerald-600 rounded-full font-medium"
+                data-es="En producción" data-en="Live">En producción</span>
+            </div>
+            <h3 class="font-semibold text-zinc-900 mb-2">HabitTracker — Frontend</h3>
+            <p class="text-sm text-zinc-500 leading-relaxed mb-4 flex-1"
+              data-es="Interfaz para gestionar hábitos diarios con calendario interactivo, estadísticas de racha y gráfico semanal. Construida con React 18 y React Query como capa de estado del servidor."
+              data-en="Interface for daily habit management with an interactive calendar, streak stats and weekly chart. Built with React 18 and React Query as the server state layer.">
+              Interfaz para gestionar hábitos diarios con calendario interactivo, estadísticas de racha y gráfico semanal. Construida con React 18 y React Query como capa de estado del servidor.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tag">React 18</span>
+              <span class="tag">React Query</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Recharts</span>
+              <span class="tag">Vite</span>
+            </div>
+            <div class="flex gap-3 mt-auto">
+              <a href="https://github.com/Jorgerzm/habit-tracker" target="_blank" class="btn-outline text-xs"
+                data-es="Código" data-en="Code">Código</a>
+              <a href="https://habit-tracker-jorgerzm.vercel.app" target="_blank" class="btn-solid text-xs"
+                data-es="Ver demo →" data-en="Live demo →">Ver demo →</a>
+            </div>
+          </div>
+
+          <!-- HabitTracker Backend -->
+          <div class="group border border-zinc-200 rounded-2xl p-6 hover:border-zinc-400 transition-all hover:shadow-sm flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-orange-50 flex items-center justify-center text-base">⚙️</div>
+                <span class="text-xs font-mono text-zinc-400">backend</span>
+              </div>
+              <span class="text-xs px-2 py-0.5 bg-emerald-50 text-emerald-600 rounded-full font-medium"
+                data-es="En producción" data-en="Live">En producción</span>
+            </div>
+            <h3 class="font-semibold text-zinc-900 mb-2">HabitTracker — Backend</h3>
+            <p class="text-sm text-zinc-500 leading-relaxed mb-4 flex-1"
+              data-es="API REST con Spring Boot 3 y JWT. Implementa tres patrones de diseño en contexto real: Strategy para el cálculo de rachas, Factory para la creación de hábitos y Observer con eventos de dominio asíncronos."
+              data-en="REST API with Spring Boot 3 and JWT. Implements three design patterns in real context: Strategy for streak calculation, Factory for habit creation and Observer with async domain events.">
+              API REST con Spring Boot 3 y JWT. Implementa tres patrones de diseño en contexto real: Strategy para el cálculo de rachas, Factory para la creación de hábitos y Observer con eventos de dominio asíncronos.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tag">Java 21</span>
+              <span class="tag">Spring Boot 3</span>
+              <span class="tag">JWT</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Railway</span>
+            </div>
+            <div class="flex gap-3 mt-auto">
+              <a href="https://github.com/Jorgerzm/habit-tracker" target="_blank" class="btn-outline text-xs"
+                data-es="Código" data-en="Code">Código</a>
+              <a href="https://habit-tracker-production-e70b.up.railway.app/actuator/health" target="_blank" class="btn-solid text-xs">
+                Health check →
+              </a>
+            </div>
+          </div>
+
+          <!-- Diosa de la Belleza -->
+          <div class="group border border-zinc-200 rounded-2xl p-6 hover:border-zinc-400 transition-all hover:shadow-sm flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-pink-50 flex items-center justify-center text-base">🌸</div>
+                <span class="text-xs font-mono text-zinc-400">frontend</span>
+              </div>
+              <span class="text-xs px-2 py-0.5 bg-violet-50 text-violet-600 rounded-full font-medium"
+                data-es="Prácticas" data-en="Internship">Prácticas</span>
+            </div>
+            <h3 class="font-semibold text-zinc-900 mb-2">Diosa de la Belleza</h3>
+            <p class="text-sm text-zinc-500 leading-relaxed mb-4 flex-1"
+              data-es="Landing page para un salón de belleza, desarrollada durante las prácticas. Web responsive con información de servicios y contacto."
+              data-en="Landing page for a beauty salon, developed during internship. Responsive website with service information and contact details.">
+              Landing page para un salón de belleza, desarrollada durante las prácticas. Web responsive con información de servicios y contacto.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+            <div class="flex gap-3 mt-auto">
+              <a href="https://github.com/Jorgerzm/Diosadelabelleza" target="_blank" class="btn-outline text-xs"
+                data-es="Código" data-en="Code">Código</a>
+              <a href="https://diosadelabelleza.netlify.app/" target="_blank" class="btn-solid text-xs"
+                data-es="Ver web →" data-en="Visit →">Ver web →</a>
+            </div>
+          </div>
+
+          <!-- Movies Center -->
+          <div class="group border border-zinc-200 rounded-2xl p-6 hover:border-zinc-400 transition-all hover:shadow-sm flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-zinc-100 flex items-center justify-center text-base">🎬</div>
+                <span class="text-xs font-mono text-zinc-400">android</span>
+              </div>
+            </div>
+            <h3 class="font-semibold text-zinc-900 mb-2">Movies Center</h3>
+            <p class="text-sm text-zinc-500 leading-relaxed mb-4 flex-1"
+              data-es="Aplicación móvil Android para explorar un catálogo de películas. Arquitectura limpia y modular con Firebase como backend en tiempo real."
+              data-en="Android mobile app to explore a movie catalog. Clean and modular architecture using Firebase as a real-time backend.">
+              Aplicación móvil Android para explorar un catálogo de películas. Arquitectura limpia y modular con Firebase como backend en tiempo real.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="tag">Java</span>
+              <span class="tag">Android</span>
+              <span class="tag">Firebase</span>
+            </div>
+            <div class="flex gap-3 mt-auto">
+              <a href="https://github.com/Jorgerzm/Movies-Center" target="_blank" class="btn-outline text-xs"
+                data-es="Código" data-en="Code">Código</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="border-t border-zinc-100 py-20 bg-zinc-50">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-2xl font-semibold tracking-tight mb-2" data-es="Stack" data-en="Stack">Stack</h2>
+        <p class="text-zinc-500 text-sm mb-12"
+          data-es="Tecnologías con las que trabajo a diario"
+          data-en="Technologies I work with daily">
+          Tecnologías con las que trabajo a diario
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <div>
+            <h3 class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-widest mb-4"
+              data-es="Backend" data-en="Backend">Backend</h3>
+            <div class="space-y-3">
+              <div class="skill-row">
+                <span class="skill-name">Java 21</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Spring Boot 3</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Spring Security + JWT</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">PostgreSQL / SQL</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Docker</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-widest mb-4"
+              data-es="Frontend" data-en="Frontend">Frontend</h3>
+            <div class="space-y-3">
+              <div class="skill-row">
+                <span class="skill-name">React 18</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">JavaScript / TypeScript</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Tailwind CSS</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">HTML + CSS</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Vite / Astro</span>
+                <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-zinc-200">
+          <h3 class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-widest mb-4"
+            data-es="Herramientas" data-en="Tools">Herramientas</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Maven</span>
+            <span class="tag">npm</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Railway</span>
+            <span class="tag">IntelliJ IDEA</span>
+            <span class="tag">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAB -->
+    <section id="lab" class="border-t border-zinc-100 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="text-2xl font-semibold tracking-tight mb-2"
+          data-es="Laboratorio de código" data-en="Code Lab">
+          Laboratorio de código
+        </h2>
+        <p class="text-zinc-500 text-sm mb-12"
+          data-es="Decisiones técnicas reales, no tutoriales genéricos"
+          data-en="Real technical decisions, not generic tutorials">
+          Decisiones técnicas reales, no tutoriales genéricos
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+          <!-- Post 1 -->
+          <a href="https://github.com/Jorgerzm/habit-tracker" target="_blank"
+            class="group border border-zinc-200 rounded-xl p-5 hover:border-zinc-400 transition-all hover:shadow-sm block">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="text-xs font-mono px-2 py-0.5 bg-blue-50 text-blue-600 rounded-full">patterns</span>
+            </div>
+            <h3 class="font-medium text-zinc-900 text-sm mb-2 group-hover:text-blue-600 transition-colors"
+              data-es="Por qué usé Strategy en lugar de un switch para calcular rachas"
+              data-en="Why I used Strategy instead of a switch for streak calculation">
+              Por qué usé Strategy en lugar de un switch para calcular rachas
+            </h3>
+            <p class="text-xs text-zinc-400 leading-relaxed"
+              data-es="Cómo el patrón Strategy eliminó la lógica condicional en HabitTracker y facilitó añadir nuevos tipos de hábito."
+              data-en="How the Strategy pattern eliminated conditional logic in HabitTracker and made adding new habit types easy.">
+              Cómo el patrón Strategy eliminó la lógica condicional en HabitTracker y facilitó añadir nuevos tipos de hábito.
+            </p>
+            <div class="mt-4 text-xs text-zinc-400 font-mono"
+              data-es="Ver en GitHub →" data-en="View on GitHub →">Ver en GitHub →</div>
+          </a>
+
+          <!-- Post 2 placeholder -->
+          <a href="https://github.com/Jorgerzm/habit-tracker" target="_blank"
+            class="group border border-dashed border-zinc-200 rounded-xl p-5 hover:border-zinc-400 transition-all block">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="text-xs font-mono px-2 py-0.5 bg-zinc-100 text-zinc-500 rounded-full">architecture</span>
+            </div>
+            <h3 class="font-medium text-zinc-900 text-sm mb-2 group-hover:text-blue-600 transition-colors"
+              data-es="Cómo evité N+1 queries en el dashboard con una sola JOIN FETCH"
+              data-en="How I avoided N+1 queries in the dashboard with a single JOIN FETCH">
+              Cómo evité N+1 queries en el dashboard con una sola JOIN FETCH
+            </h3>
+            <p class="text-xs text-zinc-400 leading-relaxed"
+              data-es="Próximamente"
+              data-en="Coming soon">
+              Próximamente
+            </p>
+          </a>
+
+          <!-- Post 3 placeholder -->
+          <a href="https://github.com/Jorgerzm/habit-tracker" target="_blank"
+            class="group border border-dashed border-zinc-200 rounded-xl p-5 hover:border-zinc-400 transition-all block">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="text-xs font-mono px-2 py-0.5 bg-zinc-100 text-zinc-500 rounded-full">devops</span>
+            </div>
+            <h3 class="font-medium text-zinc-900 text-sm mb-2 group-hover:text-blue-600 transition-colors"
+              data-es="Despliegue de un monorepo Java + React en Railway y Vercel"
+              data-en="Deploying a Java + React monorepo on Railway and Vercel">
+              Despliegue de un monorepo Java + React en Railway y Vercel
+            </h3>
+            <p class="text-xs text-zinc-400 leading-relaxed"
+              data-es="Próximamente"
+              data-en="Coming soon">
+              Próximamente
+            </p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="border-t border-zinc-100 py-20 bg-zinc-50">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+
+          <div>
+            <h2 class="text-2xl font-semibold tracking-tight mb-6"
+              data-es="Sobre mí" data-en="About me">Sobre mí</h2>
+            <div class="space-y-4 text-zinc-500 text-sm leading-relaxed">
+              <p data-es="Empecé en biología y neurociencia, donde desarrollé una visión analítica orientada a resolver problemas complejos. Con el tiempo encontré en la programación la forma perfecta de aplicar ese mismo enfoque a crear soluciones digitales." data-en="I started in biology and neuroscience, where I developed an analytical mindset for solving complex problems. Over time I found programming to be the perfect way to apply that same approach to building digital solutions.">
+                Empecé en biología y neurociencia, donde desarrollé una visión analítica orientada a resolver problemas complejos. Con el tiempo encontré en la programación la forma perfecta de aplicar ese mismo enfoque a crear soluciones digitales.
+              </p>
+              <p data-es="Completé el Grado Superior en Desarrollo de Aplicaciones Multiplataforma y ahora me especializo en el stack Java + Spring Boot para backend y React para frontend. Me importa escribir código limpio, bien estructurado y testado." data-en="I completed a Higher Degree in Cross-Platform Application Development and now specialize in Java + Spring Boot for backend and React for frontend. I care about writing clean, well-structured and tested code.">
+                Completé el Grado Superior en Desarrollo de Aplicaciones Multiplataforma y ahora me especializo en el stack Java + Spring Boot para backend y React para frontend. Me importa escribir código limpio, bien estructurado y testado.
+              </p>
+            </div>
+
+            <div class="mt-8">
+              <h3 class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-widest mb-4"
+                data-es="Experiencia" data-en="Experience">Experiencia</h3>
+              <div class="border-l-2 border-zinc-200 pl-4 space-y-4">
+                <div>
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="text-sm font-medium text-zinc-900"
+                      data-es="Desarrollador Frontend — Prácticas"
+                      data-en="Frontend Developer — Internship">
+                      Desarrollador Frontend — Prácticas
+                    </span>
+                  </div>
+                  <div class="text-xs text-zinc-400 mb-1.5">Diosa de la Belleza · 2024</div>
+                  <p class="text-xs text-zinc-500"
+                    data-es="Desarrollé la web completa del negocio: diseño, maquetación responsive y despliegue."
+                    data-en="Developed the full business website: design, responsive layout and deployment.">
+                    Desarrollé la web completa del negocio: diseño, maquetación responsive y despliegue.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center md:justify-end">
+            <div class="relative">
+              <img src="/foto.webp" alt="Jorge Ruiz"
+                class="w-64 h-64 object-cover rounded-2xl grayscale hover:grayscale-0 transition-all duration-500" />
+              <div class="absolute -bottom-3 -right-3 w-64 h-64 rounded-2xl border-2 border-zinc-200 -z-10"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="border-t border-zinc-100 py-20">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-2xl font-semibold tracking-tight mb-4"
+          data-es="¿Hablamos?" data-en="Let's talk">¿Hablamos?</h2>
+        <p class="text-zinc-500 text-sm mb-8 max-w-md mx-auto"
+          data-es="Estoy buscando mi primer empleo como desarrollador. Si tienes una oportunidad o simplemente quieres conectar, escríbeme."
+          data-en="I'm looking for my first developer role. If you have an opportunity or just want to connect, reach out.">
+          Estoy buscando mi primer empleo como desarrollador. Si tienes una oportunidad o simplemente quieres conectar, escríbeme.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="mailto:jorgerzm22@gmail.com"
+            class="inline-flex items-center gap-2 px-5 py-2.5 bg-zinc-900 text-white text-sm font-medium rounded-lg hover:bg-zinc-700 transition-colors">
+            jorgerzm22@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/jorgerzm" target="_blank"
+            class="inline-flex items-center gap-2 px-5 py-2.5 border border-zinc-200 text-zinc-700 text-sm font-medium rounded-lg hover:border-zinc-400 transition-colors">
+            LinkedIn ↗
+          </a>
+          <a href="https://github.com/Jorgerzm" target="_blank"
+            class="inline-flex items-center gap-2 px-5 py-2.5 border border-zinc-200 text-zinc-700 text-sm font-medium rounded-lg hover:border-zinc-400 transition-colors">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-zinc-100 py-8">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span class="font-mono text-sm text-zinc-400">jorgerzm</span>
+      <span class="text-xs text-zinc-400"
+        data-es="Diseñado y construido por Jorge Ruiz"
+        data-en="Designed and built by Jorge Ruiz">
+        Diseñado y construido por Jorge Ruiz
+      </span>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  html { scroll-behavior: smooth; }
+
+  .nav-link {
+    @apply text-zinc-500 hover:text-zinc-900 transition-colors;
+  }
+
+  .tag {
+    @apply text-xs px-2.5 py-1 bg-zinc-100 text-zinc-600 rounded-md font-medium;
+  }
+
+  .btn-outline {
+    @apply px-3 py-1.5 border border-zinc-200 text-zinc-600 rounded-lg hover:border-zinc-400 transition-colors font-medium;
+  }
+
+  .btn-solid {
+    @apply px-3 py-1.5 bg-zinc-900 text-white rounded-lg hover:bg-zinc-700 transition-colors font-medium;
+  }
+
+  .skill-row {
+    @apply flex items-center gap-4;
+  }
+
+  .skill-name {
+    @apply text-sm text-zinc-600 w-44 flex-shrink-0;
+  }
+
+  .skill-bar {
+    @apply flex-1 h-1.5 bg-zinc-100 rounded-full overflow-hidden;
+  }
+
+  .skill-fill {
+    @apply h-full bg-zinc-900 rounded-full;
+    transition: width 1s ease-out;
+  }
+</style>
+
+<script>
+  // ── Language toggle ────────────────────────────────────────────────────────
+  let currentLang = 'es'
+
+  const btn = document.getElementById('lang-toggle')
+  const elements = document.querySelectorAll('[data-es]')
+
+  function setLang(lang: string) {
+    currentLang = lang
+    btn!.textContent = lang === 'es' ? 'EN' : 'ES'
+    document.documentElement.lang = lang
+
+    elements.forEach(el => {
+      const text = el.getAttribute(`data-${lang}`)
+      if (text) el.textContent = text
+    })
+  }
+
+  btn?.addEventListener('click', () => {
+    setLang(currentLang === 'es' ? 'en' : 'es')
+  })
+
+  // ── Navbar scroll shadow ───────────────────────────────────────────────────
+  const header = document.querySelector('header')
+  window.addEventListener('scroll', () => {
+    header?.classList.toggle('shadow-sm', window.scrollY > 10)
+  })
+
+  // ── Skill bars animation on scroll ────────────────────────────────────────
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+          (bar as HTMLElement).style.width = (bar as HTMLElement).style.width
+        })
+      }
+    })
+  }, { threshold: 0.2 })
+
+  document.querySelectorAll('#skills').forEach(el => observer.observe(el))
+</script>
